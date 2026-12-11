@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV42faJguhdn9-sbaCPqfMERm4Q5x-8t-5srFYFG6eb2uh_DsU84ZAGd4&s=10"
+        type="image/x-icon">
+    <title>Trends #1 talent platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            /* background-color: gray; */
+            /* color: white; */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+
+        /* navbar section */
+        nav {
+            height: 85px;
+            /* background-color: antiquewhite; */
+            display: flex;
+            align-items: center;
+            background-color: white;
+            width: 100%;
+        }
+
+        nav span {
+            margin-left: 200px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            gap: 72px;
+            margin-left: 400px;
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: rgb(103, 103, 103);
+        }
+
+        nav ul li {
+            font-size: 17px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: all 0.3s ease-in;
+        }
+
+        nav ul li:hover {
+            color: rgba(0, 0, 0, 0.822);
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #ff9102;
+            border-radius: 20px;
+            margin-left: 130px;
+            color: #ffffff;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: all 0.3s ease-in;
+        }
+
+        button:hover {
+            background-color: #05d7ccdb;
+        }
+
+        /* main part of main page */
+        main {
+            height: 400px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr;
+            max-width: 80vw;
+            gap: 30px;
+            margin: auto;
+            margin-top: 48px;
+        }
+        /* participate now part  */
+        h1 {
+            margin-top: 130px;
+            font-size: 48px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            text-align: center;
+        }
+        .first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.first span {
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.first p {
+    font-size: 23px;
+    width: 44vw;
+    text-align: center;
+}
+
+.second {
+    max-width: 50vw;
+    margin: auto;
+    display: flex;
+    /* justify-content: center; */
+    align-items: end;
+    margin-top: 40px;
+}
+
+.trends {
+    font-size: 31px;
+    font-weight: 600;
+}
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 20px;
+    color: white;
+    text-shadow: 2px 2px 5px black; 
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.box h3 {
+    font-size: 26px;
+    margin-bottom: 5px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.box p {
+    font-size: 15px;
+    font-weight: 500;
+    font-family: sans-serif;
+}
+
+/* Background images add kiye hain */
+.box1 {
+    background-image: url(https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=400&q=80);
+}
+.box2 {
+    background-image: url(https://t4.ftcdn.net/jpg/02/54/28/89/360_F_254288948_hy4c6gqgNKFDSwEJaztPGT72UvAMEejm.jpg);
+}
+.box3 {
+    background-image: url(https://images.unsplash.com/photo-1562572159-4efc207f5aff?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+}
+.box4 {
+    background-image: url(https://images.unsplash.com/photo-1616423640778-28d1b53229bd?auto=format&fit=crop&w=400&q=80);
+}
+
+.mission-section {
+    text-align: center;
+    margin: 100px auto 50px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    max-width: 60vw;
+}
+
+.mission-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #302e2e;
+}
+
+.mission-section p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+    </style>
+</head>
+
+<body>
+    <nav>
+        <span><img src="https://findlogovector.com/wp-content/uploads/2019/03/reliance-trends-logo-vector.png"
+                alt="#trends" height="88px" width="140px">
+        </span>
+        <ul>
+            <a href="main.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li style="color: black;font-weight: bold;">About</li>
+            </a>
+            <a href="contact.html">
+                <li>Contact us</li>
+            </a>
+        </ul>
+        <a href="login.html"><button>Sign in</button></a>
+    </nav>
+     <section class="first">
+            <span>
+                WORLD BEST <b>Talent Platform</b> Trends
+                <img width="80px" src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png" alt="">
+            </span>
+            <p> Runs online and city-based auditions across India (including Patna, Delhi, and Mumbai) specifically covering dance, ramp walk modeling, and singing.</p>
+        </section>
+        <section class="second">
+            <img src="https://thumbs.dreamstime.com/b/isolated-silhouette-logo-featuring-bold-text-trend-upward-downward-arrow-symbols-symbolizing-growth-decline-arrows-474684939.jpg"
+                alt="" width="50px">
+            <span class="trends">Trands</span>
+            <span class="small">
+                v2023.1(released 08/16/2023) | trands</span>
+        </section>
+
+    <main>
+        <div class="box box1">
+            <h3>Dance</h3>
+            <p>Showcase Your Moves</p>
+        </div>
+        <div class="box box2">
+            <h3>Singing</h3>
+            <p>Let Your Voice Echo</p>
+        </div>
+        <div class="box box3">
+            <h3>Modeling</h3>
+            <p>Own The Ramp Walk</p>
+        </div>
+        <div class="box box4">
+            <h3>Acting</h3>
+            <p>Express Your Emotions</p>
+        </div>
+    </main>
+    <section class="mission-section">
+        <h2>Our Mission</h2>
+        <p>
+            Trends ka main maqsad India ke har chhote shahar aur bade city se hidden talents ko ek bada stage provide karna hai. Hum online aur offline auditions ke zariye aapke sapno ko udaan dete hain. Join us and let the world see what you are made of.
+        </p>
+    </section>
+    <footer>
+        <p>&copy; 2026 Trends Talent Platform. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

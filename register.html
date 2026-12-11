@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV42faJguhdn9-sbaCPqfMERm4Q5x-8t-5srFYFG6eb2uh_DsU84ZAGd4&s=10" type="image/x-icon">
+    <title>Trends #1 talent platform</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        background-image: url(bg.webp);
+        background-repeat: none;
+        background-size: cover;
+        color: white;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    .box{
+            background-color: #dae739ad;
+        height: 570px;
+        width: 850px;
+        margin-top: 80px;
+        border-radius: 20px;
+    }
+
+    .box h1 {
+        color: rgba(0, 0, 0, 0.777);
+        text-align: center;
+        margin-top: 17px;
+    }
+
+    .x {
+        display: grid;
+        grid-template-columns: 120px 120px;
+        grid-template-rows: 120px 120px 120px;
+    }
+
+    .grid {
+           height: 368px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    color: rgb(252, 252, 252);
+    margin-top: 10px;
+    }
+
+    .grid div{
+           margin-left: 95px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
+
+    .grid input{
+           width: 210px;
+    height: 28px;
+    border: none;
+    border-radius: 10px;
+    padding: 0 18px;
+    transition: all 0.3s linear, box-shadow 0.5s;
+    }
+    .grid input:hover{
+        transform: scale(1.05);
+        box-shadow: 0px 2px 20px rgba(77, 255, 6, 0.894);
+    }
+
+    .grid select{
+         width: 250px;
+    height: 28px;
+    border: none;
+    border-radius: 10px;
+    padding: 0 18px;
+    }
+
+    .box button{
+           padding: 11px 45px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: rgba(126, 16, 236, 0.777);
+    font-size: 17px;
+    font-weight: bolder;
+    margin-left: 355px;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: all 0.3s linear;
+    }
+    .box button:hover{
+        background-color: rgba(89, 0, 179, 0.897);
+    }
+    .box p{
+        text-align: center;
+        margin-top: 4px;
+        font-size: 15px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .box p a{
+        color: rgba(13, 110, 253, 1);
+    }
+</style>
+
+<body>
+    <div class="box">
+        <h1>Create new account</h1>
+        <div class="grid">
+            <div>
+                <h4>Full name*</h4>
+                <input type="text">
+            </div>
+            <div>
+                <h4>Contact*</h4>
+                <input type="text">
+            </div>
+            <div>
+                <h4>Email*</h4>
+                <input type="text">
+            </div>
+            <div>
+                <h4>Role*</h4>
+                <select name="role" id="">
+                    <option value="select">--Select--</option>
+                    <option value="Dancing">Dancing</option>
+                    <option value="Singing">Singing</option>
+                    <option value="Catwalk">Catwalk</option>
+                    <option value="Modeling">Modeling</option>
+                </select>
+            </div>
+            <div>
+                <h4>Gender*</h4>
+                <select name="gender" id="">
+                    <option value="Select">---Select---</option>
+                    <option value="Select">Male</option>
+                    <option value="Select">Female</option>
+                    <option value="Select">Other</option>
+                </select>
+            </div>
+            <div>
+                <h4>Password*</h4>
+                <input type="text">
+            </div>
+            <div>
+                <h4>Confirm Password*</h4>
+                <input type="text">
+            </div>
+        </div>
+        <a href="main.html">
+        <button type="submit">Submit</button></a>
+        <p>You have already an acount? <a href="login.html">Login here</a></p>
+    </div>
+
+</body>
+
+</html>

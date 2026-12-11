@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV42faJguhdn9-sbaCPqfMERm4Q5x-8t-5srFYFG6eb2uh_DsU84ZAGd4&s=10" type="image/x-icon">
+    <title>Trends #1 talent platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+           background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTip2ODd_y6Girnl01297f53hHGsbX2PEnJsIvQ5yM13JIfu1ilhjsxvQq2&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    color: white;
+    gap: 83px;
+    font-family: system-ui;
+        }
+
+        header {
+                height: 530px;
+    width: 30vw;
+    background-color: rgb(93 89 91 / 37%);
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px 0px rgb(25 18 18);
+    backdrop-filter: blur(5px);
+    /* background-blend-mode: hue; */
+    /* border: solid #000000; */
+    margin-top: 117px;
+    transition: all 0.4s ease;
+        }
+
+        header:hover {
+            transform: translateY(-4px) scale(1.03);
+            /* box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4); */
+            /* border: 1px solid rgb(158, 152, 93); */
+        }
+
+        header h2 {
+            color: #ada9a9;
+            display: flex;
+            justify-content: center;
+            margin-top: 37px;
+            font-size: 29px;
+        }
+
+        .first {
+            font-size: 20px;
+            font-family: cursive;
+            margin-left: 130px;
+            margin-top: 51px;
+
+        }
+
+        input {
+            margin-top: 20px;
+            padding: 11px 40px;
+            display: flex;
+            margin-left: 94px;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.4);
+            transition: all 0.5s ease;
+            border: none;
+        }
+
+        input:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 2px 20px rgba(226, 255, 6, 0.894);
+
+        }
+
+        #pass {
+            font-size: 20px;
+            font-family: cursive;
+            margin-left: 173px;
+            margin-top: 47px;
+        }
+
+        .log {
+            color: white;
+            display: flex;
+            justify-content: center;
+            /* margin-top: 16px; */
+            margin: 66px 52px;
+            padding: 6px 50px;
+            font-size: 19px;
+            border-radius: 15px;
+            border: none;
+            background-color: rgba(24, 105, 244, 0.848);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .log:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .reg {
+            color: white;
+            display: flex;
+            position: absolute;
+            padding: 6px 50px;
+            font-size: 18px;
+            border-radius: 15px;
+            border: none;
+            background-color: rgba(24, 105, 244, 0.848);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            right: 34px;
+            bottom: 85px;
+        }
+
+        .reg:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .pass a {
+            display: flex;
+            justify-content: center;
+            /* margin-top: 16px; */
+            position: relative;
+            bottom: 55px;
+            color: aqua;
+        }
+
+        header a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .txt {
+            max-width: 50vw;
+            display: flex;
+            gap: 26px;
+            flex-direction: column;
+            color: white;
+            margin-top: 260px;
+            font-size: 25px;
+            
+        }
+        .txt p{
+            font-size: 20px;
+        }
+        /* Yaha se media query shuru karein - ISE SABSE NICHE RAKHNA HAI */
+        @media screen and (max-width: 768px) {
+            body {
+                flex-direction: column;
+                align-items: center;
+                gap: 40px;
+                padding: 30px 15px;
+                height: auto;
+            }
+
+            .txt {
+                max-width: 100%;
+                margin-top: 20px;
+                text-align: center;
+                align-items: center;
+            }
+
+            header {
+                width: 90%;
+                height: auto;
+                margin-top: 0;
+                padding-bottom: 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header h2 {
+                margin-top: 25px;
+                text-align: center;
+            }
+
+            /* Margin-left hata kar sab center kar diya hai mobile ke liye */
+            .first, #pass {
+                margin-left: 0;
+                margin-top: 25px;
+                text-align: center;
+            }
+
+            input {
+                margin-left: 0;
+                width: 80%;
+                box-sizing: border-box;
+            }
+
+            /* Buttons ki styling aur absolute position fix ki hai */
+            .log {
+                margin: 30px 0 15px 0;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .reg {
+                position: static;
+                margin: 0 0 20px 0;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .pass a {
+                bottom: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="txt">
+        <h1>Trends
+            <br>
+            <span style="color:  #867ed2;">Show your talent here</span>
+        </h1>
+        <p>Our platform is a vibrant community built for dancers, singers, catwalk models, and creators of all kinds to
+            showcase their unique skills and passions.</p>
+    </div>
+    <header>
+        <h2>Log in to your account</h2>
+        <div class="first">Enter your Name</div>
+        <input type="text" required>
+        <div id="pass">Password</div>
+        <input type="text" required>
+
+        <a href="main.html"><button class="log">log in</button></a>
+        <a href="register.html"><button class="reg">Register</button></a>
+        <div class="pass"><a href="forget.html">forgot your Password?</a></div>
+    </header>
+</body>
+
+</html>

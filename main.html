@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV42faJguhdn9-sbaCPqfMERm4Q5x-8t-5srFYFG6eb2uh_DsU84ZAGd4&s=10"
+        type="image/x-icon">
+    <title>Trends #1 talent platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* background-color: gray; */
+            /* color: white; */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* navbar section */
+        nav {
+            height: 85px;
+            /* background-color: antiquewhite; */
+            display: flex;
+            align-items: center;
+            background-color: white;
+            width: 100%;
+        }
+
+        nav span {
+            margin-left: 200px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            gap: 72px;
+            margin-left: 400px;
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: rgb(103, 103, 103);
+        }
+
+        nav ul li {
+            font-size: 17px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: all 0.3s ease-in;
+        }
+
+        nav ul li:hover {
+            color: black;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #ff9102;
+            border-radius: 20px;
+            margin-left: 130px;
+            color: #ffffff;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: all 0.3s ease-in;
+        }
+
+        button:hover {
+            background-color: #05d7ccdb;
+        }
+
+        /* main part of main page */
+        main {
+            height: 400px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr;
+            max-width: 80vw;
+            gap: 30px;
+            margin: auto;
+        }
+
+        .box {
+            height: 370px;
+            width: 234px;
+            background-color: whitesmoke;
+            margin-top: 100px;
+            margin-right: 50px;
+            border-radius: 20px;
+            transition: all 0.4s linear;
+        }
+
+        .box1 {
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcOh9jnY58kDxmG4jZr86DqEcJWfwZKS1GvsQP_kU5IStizqviwFeqNEgj&s=10);
+            background-size: cover;
+        }
+
+        .box2 {
+            background-image: url(https://cdn.pixabay.com/photo/2025/11/18/15/41/15-41-22-232_640.jpg);
+            background-size: cover;
+        }
+
+        .box3 {
+            background-image: url(https://thumbs.dreamstime.com/b/indian-female-model-performing-ramp-walk-fashion-show-new-delhi-india-november-young-walks-runway-designer-ethnic-clothes-185347219.jpg);
+            background-size: cover;
+            /* background-position: center cen; */
+        }
+
+        .box4 {
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT79izX2h5zR-iZtZaZGkW0RncQBDYN-nWGZyBUGYQGQ2vKXeiSd-HeCiCu&s=10);
+            background-size: cover;
+        }
+
+        .box:hover {
+            transform: translateY(-7px) scale(1.04);
+        }
+
+        /* participate now part  */
+        h1 {
+            margin-top: 130px;
+            font-size: 48px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            text-align: center;
+        }
+
+        .line {
+            background-color: green;
+            height: 3px;
+            width: 80px;
+            margin-left: 538px;
+        }
+
+        .explore {
+            /* background-color: #10a960; */
+            width: 100%;
+            height: 430px;
+            /* margin-top: 231px; */
+        }
+
+        .explore h2 {
+            text-align: center;
+            font-size: 41px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            letter-spacing: -1px;
+        }
+
+        .left {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 32px;
+        }
+
+        .left img {
+            border-radius: 13px;
+        }
+
+        .explore button {
+            position: relative;
+            padding: 8px 111px;
+            left: 142px;
+            bottom: 110px;
+            background-color: white;
+            font-weight: 700;
+            font-size: 18px;
+            border: 2px solid;
+            color: black;
+            border-radius: 396px;
+            font-family: system-ui;
+            cursor: pointer;
+        }
+
+        .explore button:hover {
+            background-color: rgb(224, 218, 218);
+        }
+
+        /* video part  */
+
+
+        section {
+            background-color: black;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            height: 400px;
+            margin-top: 20px;
+        }
+
+        .video img {
+            height: 345px;
+            margin-left: 80px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .txt {
+            margin-top: 140px;
+            margin-left: 149px;
+        }
+
+        .video video {
+            height: 362px;
+            width: 352px;
+            position: relative;
+            bottom: 361px;
+            left: 125px;
+        }
+
+        .video {
+            margin-left: 137px;
+        }
+
+        footer {
+            background-color: black;
+            height: 560px;
+            width: 100%;
+        }
+
+        .end ul {
+            display: flex;
+            justify-content: space-around;
+            gap: 432px;
+            padding-top: 38px;
+        }
+
+        .English {
+            padding: 13px 29px;
+            border: 2px solid white;
+            background: black;
+            color: white;
+            /* font-family: monospace; */
+            font-weight: 800;
+            border-radius: 100px;
+            cursor: pointer;
+        }
+
+        hr {
+            width: 82vw;
+            margin: 26px auto;
+        }
+
+        .data {
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .element {
+            color: #d3d0d0;
+            /* padding: 13px; */
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        article {
+            position: relative;
+            left: 116px
+        }
+
+        .data ul {
+            list-style: none;
+            gap: 20px;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            margin-top: 8px;
+            font-size: 17px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .endtext {
+            display: flex;
+            gap: 145px;
+        }
+
+        .copyright {
+            color: white;
+            position: relative;
+            /* right: -67vw; */
+            display: flex;
+            justify-content: flex-end;
+            right: 114px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <span><img src="https://findlogovector.com/wp-content/uploads/2019/03/reliance-trends-logo-vector.png"
+                alt="#trends" height="88px" width="140px">
+        </span>
+        <ul>
+            <a href="main.html">
+                <li style="color: black;font-weight: bold;">Home</li>
+            </a>
+            <a href="about.html">
+                <li>About</li>
+            </a>
+            <a href="contact.html">
+                <li>Contact us</li>
+            </a>
+        </ul>
+        <a href="login.html"><button>Sign in</button></a>
+    </nav>
+    <main>
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </main>
+    <h1>Watch on T.V</h1>
+    <div class="line"></div>
+    <section>
+        <div class="txt"> <span
+                style="font-size: 38px;font-weight: bolder; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Watch
+                On Your T.V</span><br><span
+                style="font-size: 20px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Show your
+                Perfomance in your T.V and it is also avilable on MX player</span></div>
+        <div class="video"><img src="tv.png"
+                alt=""><video src="mp4.mp4" autoplay muted loop></video></div>
+    </section>
+    <h1>Participate Now</h1>
+    <div class="line"></div>
+    <div class="con"></div>
+    <div class="explore">
+        <div class="left">
+            <h2>Show you Talent and win Exclusive Price and rewards to yourself.</h2><img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB5jgNVfsCPQ6YM5fO54lzhAvPx2nfOWXvhn7vzNumbA&s=10"
+                alt="" width="500px" height="380px">
+        </div><a href="partcipate.html"><button>Participate Now</button></a>
+    </div>
+
+    <footer>
+        <div class="end">
+            <ul>
+                <li><img src="https://b.zmtcdn.com//data/edition_assets/17829079465633.png" alt="" class="colatext"
+                        height="140px" width="130px"></li>
+                <li><button class="English">India | English</button></li>
+            </ul>
+        </div>
+        <hr>
+        <div class="endtext">
+            <article>
+                <div class="element">
+                    <h4>ABOUT US</h4>
+                </div>
+                <div class="data">
+                    <ul>
+                        <li>Our Company</li>
+                        <li>Media Center</li>
+                        <li>History</li>
+                        <li>Careers</li>
+                        <li>Leadership</li>
+                    </ul>
+                </div>
+            </article>
+            <article>
+                <div class="element">
+                    <h4>Need Help?</h4>
+                </div>
+                <div class="data">
+                    <ul>
+                        <li>FAQ</li>
+                        <li>Sitemap</li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+            </article>
+            <article>
+                <div class="element">
+                    <h4></h4>
+                </div>
+                <div class="data">
+                    <ul>
+                        <li>Consumer Privacy Notice</li>
+                        <li>Financial & Policy Documents</li>
+                        <li>Supplier Terms & Conditions – </li>
+                        <li>Concentrate Production Services (CPS)</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+        <hr>
+        <div class="copyright">© 2026 The Trends Platform. All rights reserved.</div>
+    </footer>
+</body>
+
+</html>

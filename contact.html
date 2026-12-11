@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV42faJguhdn9-sbaCPqfMERm4Q5x-8t-5srFYFG6eb2uh_DsU84ZAGd4&s=10"
+        type="image/x-icon">
+    <title>Trends #1 talent platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: whitesmoke; }
+        nav {
+            height: 85px;
+            display: flex;
+            align-items: center;
+            background-color: white;
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+        }
+
+        nav span {
+            margin-left: 200px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            gap: 72px;
+            margin-left: 400px;
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: rgb(103, 103, 103);
+        }
+
+        nav ul li {
+            font-size: 17px;
+            transition: all 0.3s ease-in;
+        }
+
+        nav ul li:hover {
+            color: black;
+        }
+
+        nav button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #ff9102;
+            border-radius: 20px;
+            margin-left: 130px;
+            color: #ffffff;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: all 0.3s ease-in;
+        }
+
+        nav button:hover {
+            background-color: #05d7ccdb;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            max-width: 75vw;
+            margin: 60px auto;
+            display: flex;
+            gap: 60px;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .contact-info h2, .contact-form h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #333;
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .contact-details div {
+            margin-bottom: 20px;
+            font-size: 17px;
+            font-weight: 500;
+            color: #444;
+        }
+
+        /* Form */
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 398px;
+            padding: 15px 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+        }
+
+        .contact-form .submit-btn {
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            background-color: #ff9102;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-left: 0; 
+        }
+
+        .contact-form .submit-btn:hover {
+            background-color: #05d7ccdb;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <span><img src="https://findlogovector.com/wp-content/uploads/2019/03/reliance-trends-logo-vector.png"
+                alt="#trends" height="88px" width="140px">
+        </span>
+        <ul>
+            <a href="main.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li>About</li>
+            </a>
+            <a href="contact.html">
+                <li style="color: black; font-weight: bold;">Contact us</li>
+            </a>
+        </ul>
+        <a href="login.html"><button>Sign in</button></a>
+    </nav>
+    <div class="contact-container">
+    
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>Agar aapke paas auditions, registration, ya hamare platform se related koi bhi sawal hai, toh humse sampark karein. Humari team jaldi hi aapko reply karegi.</p>
+            
+            <div class="contact-details">
+                <div> <b>Address:</b> Rajendra Nagar, Patna, Bihar, 800016</div>
+                <div> <b>Phone:</b> +91 9876543****</div>
+                <div> <b>Email:</b> support@trendstalent.com</div>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h2>Send a Message</h2>
+            <form action="#">
+                <input type="text" placeholder="Your Name">
+                <input type="text" placeholder="Your Email ID" >
+                <textarea placeholder="Write your message here..." ></textarea>
+                <button class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
